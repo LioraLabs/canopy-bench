@@ -1,0 +1,9 @@
+[submodule "repos/rust-analyzer"]
+	path = repos/rust-analyzer
+	url = https://github.com/rust-lang/rust-analyzer.git
+[submodule "repos/gitea"]
+	path = repos/gitea
+	url = https://github.com/go-gitea/gitea.git
+[submodule "repos/sentry"]
+	path = repos/sentry
+	url = https://github.com/getsentry/sentry.git

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+results/*.json
+results/*.jsonl
+results/archive/
+results/.canopy-stub/
+results/prompt-tests/
+prompts/
+repos/*/baseline/
+repos/*/canopy/
+repos.bak/
